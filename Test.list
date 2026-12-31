@@ -99,5 +99,5 @@ DOMAIN-SUFFIX,ip.net.coffee
 DOMAIN-SUFFIX,browserleaks.com
 DOMAIN-SUFFIX,db-ip.com
 DOMAIN-SUFFIX,showip.net
-DOMAIN-SUFFIX,ip-go.com
+#DOMAIN-SUFFIX,ip-go.com
 DOMAIN-SUFFIX,getip.com
